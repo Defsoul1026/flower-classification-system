@@ -1,0 +1,15 @@
+tensorflow>=2.16,<2.20
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+streamlit>=1.38
+numpy>=1.26
+pandas>=2.2
+opencv-python-headless>=4.10
+Pillow>=10.4
+matplotlib>=3.9
+seaborn>=0.13
+scikit-learn>=1.5
+tf2onnx>=1.16
+onnxruntime>=1.18
+requests>=2.32

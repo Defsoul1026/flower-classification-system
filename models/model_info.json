@@ -1,0 +1,20 @@
+{
+  "model_name": "mobilenetv2_flower_classifier",
+  "input_size": [
+    224,
+    224,
+    3
+  ],
+  "class_count": 5,
+  "classes": [
+    "Daisy",
+    "Dandelion",
+    "Rose",
+    "Sunflower",
+    "Tulip"
+  ],
+  "parameter_count": 2422597,
+  "validation_accuracy": 0.9019073843955994,
+  "training_seconds": 352.58,
+  "tensorflow_version": "2.19.1"
+}

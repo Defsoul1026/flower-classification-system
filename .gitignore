@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.venv*/
+data/raw/
+data/train/
+data/val/
+data/test/
+data/.split_complete.json
+models/*.keras
+models/*.onnx
+models/saved_model/
+models/checkpoints/
+logs/
